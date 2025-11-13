@@ -1,0 +1,41 @@
+{
+  "animateLoading": true,
+  "borderOpacity": 100,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": 1,
+  "bottomRow": 77,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "flexVerticalAlignment": "start",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "brv3ous0zr",
+  "leftColumn": 9,
+  "mobileBottomRow": 64,
+  "mobileLeftColumn": 11,
+  "mobileRightColumn": 35,
+  "mobileTopRow": 32,
+  "needsErrorInfo": false,
+  "originalBottomRow": 95,
+  "originalTopRow": 32,
+  "parentColumnSpace": 11.96875,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 46,
+  "source": "https://www.example.com",
+  "topRow": 14,
+  "type": "IFRAME_WIDGET",
+  "version": 1,
+  "widgetId": "1tz1ecmxhr",
+  "widgetName": "Iframe1"
+}
